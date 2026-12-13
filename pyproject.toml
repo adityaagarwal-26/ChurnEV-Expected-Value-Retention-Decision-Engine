@@ -1,0 +1,10 @@
+[project]
+name = "business-churn"
+version = "0.1.0"
+description = "End-to-end customer churn prediction with business-impact framing, calibrated probabilities, SHAP explainability, FastAPI serving, and Streamlit dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

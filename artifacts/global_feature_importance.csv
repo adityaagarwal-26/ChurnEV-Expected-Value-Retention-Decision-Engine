@@ -1,0 +1,29 @@
+feature,label,mean_abs_shap
+last_auto_renew,Auto-renew enabled,0.5664057737787738
+active_days_90d,Active days (last 90d),0.302019201433985
+days_to_expire,Days until membership expires,0.2621743986061038
+auto_renew_rate,Historical auto-renew rate,0.20188333614933918
+completion_rate_30d,Track completion rate (30d),0.1495046925581193
+last_is_cancel,Latest event was cancellation,0.14608187182220006
+secs_7d,Listening seconds (last 7d),0.14061197195518693
+secs_30d,Listening seconds (last 30d),0.10298977738418749
+usage_ratio_7d_30d,Usage trend (7d vs 30d),0.0751059230086823
+secs_90d,Listening seconds (last 90d),0.060858139002729426
+tenure_days,Account tenure (days),0.055921279411872526
+days_since_last_log,Days since last activity,0.05326072412279587
+registered_via,Registration channel,0.05283415586270001
+active_days_7d,Active days (last 7d),0.04913254293159333
+tracks_completed_30d,Completed tracks (last 30d),0.033622933821381984
+gender_encoded,Gender,0.03266737306635265
+monetary_avg_tx,Average transaction spend ($),0.031640274754845536
+recency_tx_days,Days since last transaction,0.03152172237714777
+city,City code,0.030923240867714703
+active_days_30d,Active days (last 30d),0.02927426595307531
+monetary_total_90d,"Spend (last 90d, $)",0.022594618401184607
+last_discount_ratio,Last plan discount ratio,0.02098705578953204
+bd,Customer age,0.02069247127629964
+usage_ratio_30d_90d,Usage trend (30d vs 90d),0.02061103951432138
+payment_method_id,Payment method ID,0.008736452064586255
+cancel_count_90d,Cancellations (last 90d),0.005628346626057557
+tx_count_90d,Transactions (last 90d),0.0026417868824344243
+last_plan_days,Current plan length (days),0.0
