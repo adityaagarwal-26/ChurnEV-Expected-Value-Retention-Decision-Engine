@@ -1,6 +1,6 @@
 # Customer Churn Prediction with Business-Impact Framing
 
-An end-to-end customer churn prediction and retention decisioning system
+An end-to-end customer churn prediction and retention decisioning 
 
 Instead of stopping at a churn probability score, this system predicts **30-day churn risk** from leakage-free behavioral snapshots, calibrates probabilities for expected-value math, explains **why** each customer is at risk using **SHAP**, and recommends **who to target with a retention offer** under a budget constraint.
 
